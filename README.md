@@ -1,42 +1,61 @@
-# SHIVAM-KUMAR
-this is my first git repository.
-<br>
-author - Shivam Kumar
+<div align="center">⚡ SHIVAM KUMAR ⚡
 
-hello everyone
-my name is shivam kumar B.Tech Student | Computer Science & Engineering (Internet of Things)
-Kolkata, West Bengal, India  |  Email: shivams97547@gmail.com  |  LinkedIn Profile
-PROFESSIONAL SUMMARY
-Motivated B.Tech student specializing in Computer Science and Engineering (IoT), with a strong interest in software development, web technologies, and innovation. Skilled in HTML5, CSS3, and JavaScript, with hands-on experience building and deploying web projects. Familiar with Git, GitHub, Visual Studio Code, AWS Amplify, and Vercel. A quick learner who enjoys solving practical problems and is eager to contribute and grow in a professional environment.
+🎮 GAMING DEVELOPER | CSE (IoT) STUDENT
 
-EDUCATION
-Techno International Newtown, Kolkata
-Bachelor of Technology (B.Tech) — Computer Science & Engineering (IoT) | Expected Graduation: 2030
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Code.+Create.+Innovate.;Learning+DSA+and+Development;Future+Software+Developer" /><img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:14532d&height=3" width="100%"/></div>🟢 ABOUT ME
 
-TECHNICAL SKILLS
-Web Technologies: HTML5, CSS3, JavaScript Development Tools: Visual Studio Code, Git, GitHub
-AI & Development Platforms: Google Antigravity, AWS Amplify, Vercel
-Core Areas: Web Development, Problem Solving, Responsive UI Development
+- 🎓 Computer Science Engineering (IoT) Student
+- 💻 Learning Programming and Software Development
+- 🚀 Practicing Data Structures & Algorithms
+- 🎮 Interested in Game Development
+- 🌱 Always learning new technologies
+- 🎯 Goal: Become a skilled Software Developer
 
-PROJECTS
-AccessAble — Accessibility Information Platform
-• Built a web platform focused on helping users explore accessibility information about public places.
-• Added interactive place search and detailed accessibility information to support more informed decisions.
-• Live Demo: accessable-nine.vercel.app
+⚔️ TECH STACK
 
-Personal Portfolio Website
-• Designed and developed a portfolio website to present skills and projects with a modern, responsive interface.
-• Deployed the website using AWS Amplify.
-• Live Demo: AWS Amplify Portfolio
-Afghani Momos — Business Website Concept
-• Created a website concept for a local food business, focusing on visual design, animations, and user experience.
+<p align="center">
+<img src="https://skillicons.dev/icons?i=cpp,java,python,html,css,mysql,git,github,vscode&theme=dark" />
+</p>🎯 CURRENT FOCUS
 
-SOFT SKILLS
-Adaptability • Quick Learning • Problem Solving • Teamwork • Creativity • Time Management
-CAREER OBJECTIVE
-To begin my professional journey with an organization like Reliance Jio, where I can apply my technical knowledge, learn from experienced professionals, strengthen my industry skills, and contribute to team and organizational goals.
+[+] C++ Programming
+[+] Java Development
+[+] Python Programming
+[+] Data Structures & Algorithms
+[+] HTML & CSS
+[+] Problem Solving
 
-⭐ If you like this project, don't forget to give it a star!
+🚀 MY PROJECTS
+
+Project| Description
+🎮 Battle X| Game Development
+💻 DSA Practice| Coding & Problem Solving
+🌐 Web Development| HTML & CSS Projects
+🤖 IoT Projects| Smart Technology
+
+📊 GITHUB STATISTICS
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=shivams97547-prog&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivams97547-prog&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000" width="49%" />
+</p>🔥 CONTRIBUTION STREAK
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=shivams97547-prog&theme=chartreuse-dark&hide_border=true&background=000000" width="80%" />
+</p>🏆 GITHUB TROPHIES
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=shivams97547-prog&theme=matrix&no-frame=true&row=1&column=6" width="100%" />
+</p>🌐 CONNECT WITH ME
+
+<p align="center">
+<a href="https://github.com/shivams97547-prog">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=39FF14"/>
+</a>
+</p>---
+
+<div align="center">💚 CODE • CREATE • INNOVATE • REPEAT
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:14532d&height=100&section=footer" width="100%"/></div>
 
 
 
